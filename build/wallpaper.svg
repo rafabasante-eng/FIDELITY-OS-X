@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3072" height="1920" viewBox="0 0 3072 1920">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a4a"/>
+      <stop offset="0.55" stop-color="#1b2f8f"/>
+      <stop offset="1" stop-color="#3a1460"/>
+    </linearGradient>
+    <radialGradient id="b1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2fb6ff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#2fb6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5fa2" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff5fa2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="b4" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7d5cff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7d5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="3072" height="1920" fill="url(#base)"/>
+  <ellipse cx="700" cy="1500" rx="1500" ry="900" fill="url(#b1)"/>
+  <ellipse cx="2500" cy="1300" rx="1300" ry="1000" fill="url(#b2)"/>
+  <ellipse cx="2050" cy="1950" rx="1300" ry="650" fill="url(#b3)"/>
+  <ellipse cx="1500" cy="350" rx="1600" ry="750" fill="url(#b4)"/>
+  <path d="M0 1180 C 700 900, 1300 1500, 2000 1180 S 2900 900, 3072 1050 L3072 1260 C 2800 1120, 2300 1450, 1800 1420 S 700 1100, 0 1380 Z" fill="url(#wave)"/>
+  <path d="M0 1480 C 800 1250, 1500 1750, 2300 1500 S 2900 1350, 3072 1420 L3072 1560 C 2600 1500, 2200 1760, 1600 1720 S 600 1450, 0 1650 Z" fill="url(#wave)"/>
+</svg>

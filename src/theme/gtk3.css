@@ -1,0 +1,67 @@
+/* FIDELITY OS X — tema de ventanas para aplicaciones GTK3.
+ * Se aplica encima del estilo de elementary, sin sustituirlo.
+ * Licencia MIT. */
+
+/* ---- Botones de ventana tipo semáforo ---- */
+headerbar button.titlebutton.close,
+headerbar button.titlebutton.minimize,
+headerbar button.titlebutton.maximize,
+.titlebar button.titlebutton.close,
+.titlebar button.titlebutton.minimize,
+.titlebar button.titlebutton.maximize {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 0 4px;
+  border: none;
+  border-radius: 99px;
+  background-image: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14);
+}
+
+headerbar button.titlebutton.close,    .titlebar button.titlebutton.close    { background-color: #fe5f58; }
+headerbar button.titlebutton.minimize, .titlebar button.titlebutton.minimize { background-color: #fdbc2f; }
+headerbar button.titlebutton.maximize, .titlebar button.titlebutton.maximize { background-color: #2bc842; }
+
+/* El símbolo solo aparece al pasar el ratón por encima. */
+headerbar button.titlebutton image,
+.titlebar button.titlebutton image {
+  color: transparent;
+  -gtk-icon-transform: scale(0.6);
+  -gtk-icon-shadow: none;
+}
+headerbar button.titlebutton:hover image,
+.titlebar button.titlebutton:hover image { color: rgba(0, 0, 0, 0.55); }
+
+/* Ventana en segundo plano: botones grises. */
+headerbar:backdrop button.titlebutton.close,
+headerbar:backdrop button.titlebutton.minimize,
+headerbar:backdrop button.titlebutton.maximize,
+.titlebar:backdrop button.titlebutton.close,
+.titlebar:backdrop button.titlebutton.minimize,
+.titlebar:backdrop button.titlebutton.maximize {
+  background-color: #d4d4d6;
+}
+
+/* ---- Menús con esquinas suaves ---- */
+popover {
+  border-radius: 12px;
+}
+
+/* ---- Ventanas: sombra amplia y suave, como en el Mac ---- */
+window.csd:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom) decoration {
+  box-shadow: 0 22px 60px 2px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(0, 0, 0, 0.22);
+}
+window.csd:backdrop:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom) decoration {
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.16);
+}
+
+/* ---- Botones de la barra de herramientas sin marco ---- */
+headerbar button:not(.titlebutton):not(.suggested-action):not(.destructive-action):not(.text-button) {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+headerbar button:not(.titlebutton):not(.suggested-action):not(.destructive-action):not(.text-button):hover {
+  background-color: alpha(currentColor, 0.08);
+}

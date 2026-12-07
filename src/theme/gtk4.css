@@ -1,0 +1,91 @@
+/* FIDELITY OS X — tema de ventanas para aplicaciones GTK4 y libadwaita.
+ * Se aplica encima del estilo de elementary, sin sustituirlo.
+ * Licencia MIT. */
+
+/* ---- Botones de ventana tipo semáforo ---- */
+windowcontrols { border-spacing: 8px; }
+
+windowcontrols > button.close,
+windowcontrols > button.minimize,
+windowcontrols > button.maximize {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 99px;
+  background-image: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.14);
+  transition: background-color 120ms ease-out;
+}
+
+windowcontrols > button.close    { background-color: #fe5f58; }
+windowcontrols > button.minimize { background-color: #fdbc2f; }
+windowcontrols > button.maximize { background-color: #2bc842; }
+
+windowcontrols > button.close:active    { background-color: #c9433d; }
+windowcontrols > button.minimize:active { background-color: #c79220; }
+windowcontrols > button.maximize:active { background-color: #1e9a31; }
+
+/* El símbolo solo aparece al pasar el ratón por encima del grupo. */
+windowcontrols > button > image {
+  -gtk-icon-size: 9px;
+  color: transparent;
+  -gtk-icon-shadow: none;
+}
+windowcontrols:hover > button > image { color: rgba(0, 0, 0, 0.55); }
+
+/* Ventana en segundo plano: botones grises. */
+window:backdrop windowcontrols > button.close,
+window:backdrop windowcontrols > button.minimize,
+window:backdrop windowcontrols > button.maximize {
+  background-color: #d4d4d6;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.10);
+}
+
+/* ---- Barra de título más limpia ---- */
+headerbar .title {
+  font-weight: 600;
+}
+
+/* ---- Menús y ventanas emergentes con esquinas suaves ---- */
+popover > contents {
+  border-radius: 12px;
+}
+popover modelbutton {
+  border-radius: 6px;
+}
+
+/* ---- Ventanas: sombra amplia y suave, como en el Mac ---- */
+window.csd:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom) {
+  box-shadow: 0 22px 60px 2px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(0, 0, 0, 0.22);
+}
+window.csd:backdrop:not(.maximized):not(.fullscreen):not(.tiled):not(.tiled-top):not(.tiled-left):not(.tiled-right):not(.tiled-bottom) {
+  box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.28), 0 0 0 1px rgba(0, 0, 0, 0.16);
+}
+
+/* ---- Botones de la barra de herramientas sin marco ---- */
+headerbar button:not(.titlebutton):not(.suggested-action):not(.destructive-action):not(.text-button),
+headerbar menubutton > button,
+headerbar splitbutton > button {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+headerbar button:not(.titlebutton):not(.suggested-action):not(.destructive-action):not(.text-button):hover,
+headerbar menubutton > button:hover,
+headerbar splitbutton > button:hover {
+  background-color: alpha(currentColor, 0.08);
+}
+headerbar button:not(.titlebutton):not(.suggested-action):not(.destructive-action):not(.text-button):active,
+headerbar menubutton > button:checked {
+  background-color: alpha(currentColor, 0.14);
+}
+
+/* ---- Dock: el icono que señalas se amplía ---- */
+dock-window launcher {
+  transition: transform 160ms cubic-bezier(0.25, 0.9, 0.35, 1.15);
+}
+dock-window launcher:hover {
+  transform: translateY(-14px) scale(1.32);
+}
